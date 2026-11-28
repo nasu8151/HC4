@@ -56,7 +56,7 @@ module hc4 (
     always @(*) begin
         casez (opcode[2:0])
             3'b00?: alu_result = level_C; //SM, SC
-            3'b010: {carry_out, alu_result} = level_A - level_B; //SU
+            3'b010: {carry_out, alu_result} = {1'b0, level_A} + {1'b0, ~level_B} + 5'd1; //SU: 74HC283 で A+~B+1。C4 = 借りなしで 1
             3'b011: {carry_out, alu_result} = level_A + level_B; //AD
             3'b100: alu_result = level_A ^ level_B; //XR
             3'b101: alu_result = level_A | level_B; //OR
