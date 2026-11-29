@@ -11,3 +11,4 @@ sim/cd4000.lib
 *.raw
 production/
 *.dsn
+ai-review/

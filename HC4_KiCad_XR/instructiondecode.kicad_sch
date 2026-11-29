@@ -6892,12 +6892,6 @@
 		(uuid "3eaabc1a-dafb-4e31-9f2f-3e5582efd704")
 	)
 	(junction
-		(at 204.47 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "448a50d4-0752-49df-804c-945f618ca309")
-	)
-	(junction
 		(at 114.3 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6908,12 +6902,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e30601c-2a10-4ea7-abbd-31dbf3f493ef")
-	)
-	(junction
-		(at 201.93 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57c08b9c-e092-425f-8667-a031a5203881")
 	)
 	(junction
 		(at 193.04 153.67)
@@ -6950,6 +6938,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7db87eab-578f-4984-971a-821a599ed7b7")
+	)
+	(junction
+		(at 198.12 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "801b5c7c-3097-437d-961c-a6e03ed251c9")
 	)
 	(junction
 		(at 165.1 25.4)
@@ -7096,12 +7090,6 @@
 		(uuid "ea0c34b0-9359-496b-a420-8e8801bd2b2d")
 	)
 	(junction
-		(at 207.01 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec2b399e-64d9-4f2d-8709-1a8f9789dc56")
-	)
-	(junction
 		(at 109.22 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7124,10 +7112,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc3c215e-0e0b-4ec6-8f8e-15ef8f9f4dfd")
-	)
-	(no_connect
-		(at 205.74 121.92)
-		(uuid "2e414c70-5d64-42b1-a92e-0476613a8fbf")
 	)
 	(no_connect
 		(at 143.51 148.59)
@@ -7787,6 +7771,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 111.76) (xy 199.39 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ebda34e-a1e9-4cd7-8e6c-b226464d803a")
+	)
+	(wire
+		(pts
 			(xy 208.28 45.72) (xy 208.28 44.45)
 		)
 		(stroke
@@ -7844,6 +7838,16 @@
 			(type default)
 		)
 		(uuid "4237f719-5a08-4b49-9b51-3ff3db2755aa")
+	)
+	(wire
+		(pts
+			(xy 199.39 114.3) (xy 198.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43dfd920-d8fe-4c3d-a9ad-9be7f18fb0b0")
 	)
 	(wire
 		(pts
@@ -8187,16 +8191,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 106.68) (xy 207.01 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b32c80a-f0b2-4753-9673-f9a0bc059fdf")
-	)
-	(wire
-		(pts
 			(xy 180.34 87.63) (xy 182.88 87.63)
 		)
 		(stroke
@@ -8294,16 +8288,6 @@
 			(type default)
 		)
 		(uuid "74285710-50d9-4a2a-a424-bd563b1d046a")
-	)
-	(wire
-		(pts
-			(xy 201.93 106.68) (xy 204.47 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7428df4a-ac40-4659-bfc9-346faffc6666")
 	)
 	(wire
 		(pts
@@ -8477,6 +8461,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 114.3) (xy 198.12 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dc9bf86-6e3e-4b2e-84e5-e9c6f0d82557")
+	)
+	(wire
+		(pts
 			(xy 246.38 81.28) (xy 246.38 85.09)
 		)
 		(stroke
@@ -8564,6 +8558,16 @@
 			(type default)
 		)
 		(uuid "878f363e-862f-46f5-8d6d-3670f80669dd")
+	)
+	(wire
+		(pts
+			(xy 198.12 116.84) (xy 199.39 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87f08c7a-ea2f-4e75-9115-f077073ecbe9")
 	)
 	(wire
 		(pts
@@ -8674,6 +8678,16 @@
 			(type default)
 		)
 		(uuid "91034ed0-5476-46f1-baa2-d85738b96af8")
+	)
+	(wire
+		(pts
+			(xy 189.23 109.22) (xy 199.39 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94011b88-1594-4582-84cb-c92ff93737d1")
 	)
 	(wire
 		(pts
@@ -9187,16 +9201,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 105.41) (xy 201.93 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c00fa115-b377-4ec6-9306-4ee212d0aee6")
-	)
-	(wire
-		(pts
 			(xy 135.89 71.12) (xy 135.89 68.58)
 		)
 		(stroke
@@ -9294,6 +9298,16 @@
 			(type default)
 		)
 		(uuid "c75eb958-67f2-483c-ab87-5065f6a62819")
+	)
+	(wire
+		(pts
+			(xy 198.12 116.84) (xy 198.12 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92430e6-e76a-4487-b1ee-9d3d86d01e3d")
 	)
 	(wire
 		(pts
@@ -9487,6 +9501,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 113.03) (xy 215.9 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e16aecfe-a378-4be1-b198-0d188038466d")
+	)
+	(wire
+		(pts
 			(xy 247.65 135.89) (xy 267.97 135.89)
 		)
 		(stroke
@@ -9544,16 +9568,6 @@
 			(type default)
 		)
 		(uuid "e41f0cc3-22e7-403d-adbb-97058cdffd6d")
-	)
-	(wire
-		(pts
-			(xy 207.01 106.68) (xy 209.55 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5db1150-480f-4703-8392-8e887754b312")
 	)
 	(wire
 		(pts
@@ -10135,6 +10149,16 @@
 		)
 		(uuid "75379bf7-dda3-4ad5-9b78-7cbca6a07483")
 	)
+	(label "~{Carry_Flg}"
+		(at 189.23 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78bc7494-6f5e-4066-926f-fe4572f4403f")
+	)
 	(label "~{X5}"
 		(at 191.77 76.2 0)
 		(effects
@@ -10324,6 +10348,16 @@
 			(justify left bottom)
 		)
 		(uuid "c4f2bdfd-85fb-4bda-9f6d-719efe5b80a3")
+	)
+	(label "~{Carry_EN}"
+		(at 189.23 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5b0ed0d-7508-499c-bd49-7e40d81e2c6d")
 	)
 	(label "~{Zero_Flg}"
 		(at 107.95 161.29 0)
@@ -10926,6 +10960,17 @@
 			(justify left)
 		)
 		(uuid "f5a216c4-4e48-4b92-9713-6641ab045408")
+	)
+	(hierarchical_label "ALU_Cin"
+		(shape output)
+		(at 215.9 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe48c12f-6265-48ca-9da7-e0f9dfab81e3")
 	)
 	(symbol
 		(lib_id "74xx_2:74HC138")
@@ -14603,10 +14648,10 @@
 	)
 	(symbol
 		(lib_id "74xx_2:74HC4002")
-		(at 205.74 114.3 90)
+		(at 207.01 113.03 0)
 		(mirror x)
 		(unit 2)
-		(body_style 1)
+		(body_style 2)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14614,29 +14659,29 @@
 		(dnp no)
 		(uuid "a7954fad-b82b-4f8d-bb57-1ef3f88e8a2a")
 		(property "Reference" "IC8"
-			(at 199.39 113.0299 90)
+			(at 210.566 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "74HC4002"
-			(at 202.184 115.57 90)
+			(at 211.074 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14647,7 +14692,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4002.pdf"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14658,7 +14703,7 @@
 			)
 		)
 		(property "Description" "Dual  4 input NOR gate"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14669,7 +14714,7 @@
 			)
 		)
 		(property "Sim.Library" "sim\\cd4000.lib"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14680,7 +14725,7 @@
 			)
 		)
 		(property "Sim.Name" "CD4002B"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14691,7 +14736,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14702,7 +14747,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=Y 2=A 3=B 4=C 5=D 7=VGND 14=VDD"
-			(at 205.74 114.3 0)
+			(at 207.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14841,90 +14886,6 @@
 			(project "HC4_KiCad_tb"
 				(path "/ac701ae9-c0d5-4247-9a0e-c458418535da/6e4dc021-c918-40cb-ba03-77c6a38cd702"
 					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 201.93 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aebcb9fc-9a72-4042-b98b-bdf12f028bd2")
-		(property "Reference" "#PWR072"
-			(at 201.93 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 201.93 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 201.93 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc53a49f-51f0-48e1-a3d0-2d22d0420c59")
-		)
-		(instances
-			(project "HC4_KiCad"
-				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8/164b1f41-83dc-48ee-8dfe-457b556a7022"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-			(project "HC4_KiCad_tb"
-				(path "/ac701ae9-c0d5-4247-9a0e-c458418535da/6e4dc021-c918-40cb-ba03-77c6a38cd702"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -16388,6 +16349,84 @@
 				(path "/ac701ae9-c0d5-4247-9a0e-c458418535da/6e4dc021-c918-40cb-ba03-77c6a38cd702"
 					(reference "IC4")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 198.12 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1125022-671c-40e5-9c81-e94d1ebf8c99")
+		(property "Reference" "#PWR072"
+			(at 198.12 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2178565b-0cc4-4d80-871f-a0c4460f684b")
+		)
+		(instances
+			(project "HC4_KiCad"
+				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8/164b1f41-83dc-48ee-8dfe-457b556a7022"
+					(reference "#PWR072")
+					(unit 1)
 				)
 			)
 		)

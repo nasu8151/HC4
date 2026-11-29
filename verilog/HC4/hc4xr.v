@@ -48,7 +48,7 @@ module hc4xr (
     assign data_bus    = (opcode[3] == 1'b0) ? alu_result : 4'bz; //write to data bus for ALU output or immediate data
 
     assign wr_n = !(!opcode[3] & !clk);
-    assign rd_n = !(opcode[3:2] == 3'b10 & !clk);
+    assign rd_n = !(opcode[3:2] == 2'b10 & !clk);
 
     wire inst_stack    = (opcode[3]   == 1'b0)    ? 1'b1 : 1'b0; //stack operation if opcode[3] is 0, else memory operation
     wire inst_ad_su    = (opcode[3:1] == 3'b001)  ? 1'b1 : 1'b0; //AD or SU if opcode == 0010 or 0011
@@ -60,14 +60,14 @@ module hc4xr (
     // ALU module
     always @(*) begin
         casez (opcode[2:0])
-            3'b00?: alu_result = level_C; //SM, SC
-            3'b010: {carry_out, alu_result} = {1'b0, level_A} + {1'b0, ~level_B} + 5'd1; //SU: 74HC283 で A+~B+1。C4 = 借りなしで 1
-            3'b011: {carry_out, alu_result} = level_A + level_B; //AD
-            3'b100: alu_result = level_A ^ level_B; //XR
-            3'b101: alu_result = level_A | level_B; //OR
-            3'b110: alu_result = level_A & level_B; //AN
-            3'b111: alu_result = level_A;           //SA
-            default: alu_result = 4'b0000;
+            3'b00?: begin alu_result = level_C; carry_out = 1'bx; end //SM, SC
+            3'b010: {carry_out, alu_result} = {1'b0, level_A} + {1'b0, ~level_B} + carry_flg; //SU: 74HC283 で A+~B+1。C4 = 借りなしで 1
+            3'b011: {carry_out, alu_result} = level_A + level_B + carry_flg; //AD
+            3'b100: begin alu_result = level_A ^ level_B; carry_out = 1'bx; end //XR
+            3'b101: begin alu_result = level_A | level_B; carry_out = 1'bx; end //OR
+            3'b110: begin alu_result = level_A & level_B; carry_out = 1'bx; end //AN
+            3'b111: begin alu_result = level_A; carry_out = 1'bx; end          //SA
+            default: begin alu_result = 4'b0000; carry_out = 1'bx; end
         endcase
     end
     // Main sequential logic

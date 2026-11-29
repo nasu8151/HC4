@@ -65,13 +65,13 @@ module hc4xr_tb;
     // ---------------------------------------------------------------
     // 期待値テーブル: {PC[15:0], 出力値, A, B, C, D}  (xrtest.hex のコメント参照)
     // ---------------------------------------------------------------
-    localparam N_EXP = 33;
+    localparam N_EXP = 39;
     reg [35:0] expected [0:N_EXP-1];
     initial begin
         expected[ 0] = 36'h0004_4_4321; // SA      LI
         expected[ 1] = 36'h0005_2_4321; // SC
-        expected[ 2] = 36'h0006_7_4321; // AD
-        expected[ 3] = 36'h0007_1_4321; // SU
+        expected[ 2] = 36'h0006_7_4321; // AD (4+3+Cf=0)
+        expected[ 3] = 36'h0007_0_4321; // SU (4-3-1, Cf=0 なので借り込み)
         expected[ 4] = 36'h000A_6_AC43; // XR
         expected[ 5] = 36'h000B_E_AC43; // OR
         expected[ 6] = 36'h000C_8_AC43; // AN
@@ -100,7 +100,13 @@ module hc4xr_tb;
         expected[29] = 36'h0072_0_F107; // JP NC 分岐, AD 0xF+1
         expected[30] = 36'h0088_8_8853; // SU 5-3 -> Cf=1 (JS C 分岐)
         expected[31] = 36'h0090_0_0935; // SU 3-5 -> Cf=0 (JS NC 分岐)
-        expected[32] = 36'h0092_F_F093; // 最終マーカー
+        expected[32] = 36'h0095_3_A900; // ADC 下位 A+9+0 -> Cf=1
+        expected[33] = 36'h0098_6_32A9; // ADC 上位 3+2+1 (0x3A+0x29=0x63)
+        expected[34] = 36'h009D_B_2703; // SBC 下位 2-7 (Cf=1) -> Cf=0
+        expected[35] = 36'h00A0_1_5327; // SBC 上位 5-3-1 (0x52-0x37=0x1B) -> Cf=1
+        expected[36] = 36'h00A1_6_5327; // XR (Cf=1 でも 5^3=6)
+        expected[37] = 36'h00A6_6_6A53; // JS C 分岐 (Cf=1 保持)
+        expected[38] = 36'h00A8_F_F6A5; // 最終マーカー
     end
 
     integer exp_idx = 0;
@@ -186,7 +192,7 @@ module hc4xr_tb;
             check_mem(12'h637, 4'h0); // 別ページには書かれていない
             check_mem(12'h000, 4'hA); // SA r0
             check_mem(12'h001, 4'h4); // SC r1
-            check_mem(12'h00E, 4'h1); // AD r14
+            check_mem(12'h00E, 4'h2); // AD r14 (1+0+Cf=1)
             check_mem(12'h00D, 4'hE); // SU r13 (3-5)
             check_mem(12'h00F, 4'hF); // 最終マーカー
             if (exp_idx != N_EXP) begin

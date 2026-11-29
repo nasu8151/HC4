@@ -2242,6 +2242,17 @@
 		)
 		(uuid "c3814503-33be-4426-abd7-6885641bd5ab")
 	)
+	(text "設計メモ:\n電源は5V (4.5~5.5V程度)\nロジックレベルは基本的に5VCMOSレベル\nJ1は拡張ボードも含めた電源供給、J2はROMカード、J3はメモリ用"
+		(exclude_from_sim no)
+		(at 125.984 175.768 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5909ce6-57bb-49ef-8081-625470be8189")
+	)
 	(junction
 		(at 252.73 71.12)
 		(diameter 0)
@@ -2972,16 +2983,6 @@
 			(type default)
 		)
 		(uuid "35e4b3e8-5d7d-4208-ac9f-ff330de3c57e")
-	)
-	(wire
-		(pts
-			(xy 241.3 78.74) (xy 241.3 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a6121c5-e0ca-470d-8d98-315b5247bf63")
 	)
 	(wire
 		(pts
@@ -3885,7 +3886,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 88.9) (xy 198.12 78.74)
+			(xy 198.12 76.2) (xy 198.12 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3962,16 +3963,6 @@
 			(type default)
 		)
 		(uuid "be474da4-edec-4459-a444-c17b65d73dd1")
-	)
-	(wire
-		(pts
-			(xy 198.12 78.74) (xy 241.3 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c297b184-0049-4a96-a0e9-41e2a1cfe219")
 	)
 	(wire
 		(pts
@@ -6856,6 +6847,16 @@
 				(justify left)
 			)
 		)
+		(pin "ALU_Cin" output
+			(at 198.12 76.2 270)
+			(uuid "f2e38601-5937-4078-b288-e0a996ab3a06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "HC4_KiCad"
 				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8"
@@ -6952,8 +6953,8 @@
 			)
 		)
 		(pin "~{STACKAD_LE}" input
-			(at 143.51 66.04 0)
-			(uuid "3ee01e21-127f-48f6-813c-1b9b2e1ab480")
+			(at 143.51 68.58 0)
+			(uuid "c7429b5d-feaa-4d0e-86c4-68c83171aa59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6962,8 +6963,8 @@
 			)
 		)
 		(pin "~{STACKBC_LE}" input
-			(at 143.51 68.58 0)
-			(uuid "88ad3a52-e2e8-43e3-ab17-113466168301")
+			(at 143.51 66.04 0)
+			(uuid "dc6b7feb-c2cd-4d32-9c44-5cf27882f757")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7443,8 +7444,8 @@
 			)
 		)
 		(pin "~{Jump_Hi}" input
-			(at 170.18 119.38 90)
-			(uuid "8baf75b8-08c5-4f5b-9b9e-540a5012bcd6")
+			(at 172.72 119.38 90)
+			(uuid "9b51c373-54d0-4ca8-8890-d53028c9f13a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7453,8 +7454,8 @@
 			)
 		)
 		(pin "~{Jump_Lo}" input
-			(at 172.72 119.38 90)
-			(uuid "49c75366-7b09-47ce-9863-67fd5b6f088f")
+			(at 170.18 119.38 90)
+			(uuid "ca7bbf77-5977-4a86-b6e6-d81f60fd89e0")
 			(effects
 				(font
 					(size 1.27 1.27)

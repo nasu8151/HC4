@@ -1351,12 +1351,6 @@
 		(uuid "39910026-a558-4a74-9979-931baab5bf28")
 	)
 	(junction
-		(at 124.46 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48603687-3d8f-4bce-ba82-e25371687ef1")
-	)
-	(junction
 		(at 137.16 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1405,6 +1399,12 @@
 		(uuid "69c2d577-6531-4674-9e1f-dae03737a573")
 	)
 	(junction
+		(at 113.03 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c33da25-e689-4e6d-b3b0-99d5038b7721")
+	)
+	(junction
 		(at 139.7 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1427,6 +1427,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e315682-450b-4632-869c-2487633271c0")
+	)
+	(junction
+		(at 113.03 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "937736dd-7b9d-4175-8ddc-2e4d633df01f")
 	)
 	(junction
 		(at 146.05 149.86)
@@ -1457,12 +1463,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aeaeedad-3143-4ec7-be84-d7ae7796d4a3")
-	)
-	(junction
-		(at 113.03 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b02efeee-db6d-480d-bef7-c66577931875")
 	)
 	(junction
 		(at 41.91 175.26)
@@ -2026,6 +2026,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 152.4) (xy 113.03 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10665ab8-974e-43d4-951f-2c1c23cb6395")
+	)
+	(wire
+		(pts
 			(xy 171.45 127) (xy 163.83 127)
 		)
 		(stroke
@@ -2076,7 +2086,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 143.51) (xy 124.46 144.78)
+			(xy 124.46 142.24) (xy 124.46 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2206,7 +2216,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 154.94) (xy 113.03 143.51)
+			(xy 113.03 113.03) (xy 113.03 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2466,16 +2476,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 142.24) (xy 124.46 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a6304ba-bb05-478c-a88a-df6eafd8f511")
-	)
-	(wire
-		(pts
 			(xy 134.62 76.2) (xy 137.16 76.2)
 		)
 		(stroke
@@ -2626,6 +2626,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 152.4) (xy 114.3 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f251ac2-2583-4c19-ac1a-45c750c4e3bf")
+	)
+	(wire
+		(pts
 			(xy 101.6 81.28) (xy 114.3 81.28)
 		)
 		(stroke
@@ -2643,16 +2653,6 @@
 			(type default)
 		)
 		(uuid "5feec9ea-c588-43c3-846b-e6e9828fdb41")
-	)
-	(wire
-		(pts
-			(xy 113.03 143.51) (xy 124.46 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60fc9895-3f9b-4a5a-a509-a80527400994")
 	)
 	(bus
 		(pts
@@ -2826,23 +2826,13 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 113.03) (xy 113.03 69.85)
+			(xy 113.03 113.03) (xy 113.03 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "73144953-fe48-411b-a297-ab7c26327a8d")
-	)
-	(wire
-		(pts
-			(xy 111.76 107.95) (xy 114.3 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73e9eb53-7f79-4a06-940e-61d2aa6c1edf")
 	)
 	(wire
 		(pts
@@ -2936,7 +2926,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 152.4) (xy 114.3 152.4)
+			(xy 111.76 152.4) (xy 113.03 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3186,16 +3176,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 143.51) (xy 113.03 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2d7a073-0b31-4224-9e71-eccacbb99a39")
-	)
-	(wire
-		(pts
 			(xy 137.16 190.5) (xy 139.7 190.5)
 		)
 		(stroke
@@ -3243,6 +3223,16 @@
 			(type default)
 		)
 		(uuid "ac831c8b-3865-4a53-ba48-949e07b50f79")
+	)
+	(wire
+		(pts
+			(xy 113.03 107.95) (xy 113.03 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac8d46b1-7ab6-40b1-a72f-4f67c9888cd6")
 	)
 	(wire
 		(pts
@@ -3583,6 +3573,16 @@
 			(type default)
 		)
 		(uuid "d248391b-f581-467a-8557-24243d4dad18")
+	)
+	(wire
+		(pts
+			(xy 113.03 107.95) (xy 114.3 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f5a8c7-5e1a-4d05-ba1e-2e60c4a5f880")
 	)
 	(wire
 		(pts
@@ -4408,17 +4408,6 @@
 			(justify left)
 		)
 		(uuid "609d60f8-8e33-4c4e-89af-d6c4d68fa923")
-	)
-	(hierarchical_label "~{Jump_Lo}"
-		(shape input)
-		(at 111.76 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "662a21af-0414-49c5-8d11-e02bb1182a0d")
 	)
 	(hierarchical_label "Level_B[0..3]"
 		(shape input)
