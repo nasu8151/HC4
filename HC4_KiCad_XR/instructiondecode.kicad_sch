@@ -6922,6 +6922,12 @@
 		(uuid "6e0b2f06-81a8-4ff8-a143-c2de17c8543b")
 	)
 	(junction
+		(at 215.9 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75270138-51ec-4fb7-a756-b35f03193513")
+	)
+	(junction
 		(at 173.99 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7388,6 +7394,16 @@
 			(type default)
 		)
 		(uuid "19717e38-0af0-46bf-9311-391fc330c29b")
+	)
+	(wire
+		(pts
+			(xy 215.9 113.03) (xy 217.17 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a453389-77d7-42a6-9208-c225943494fe")
 	)
 	(wire
 		(pts
@@ -9111,6 +9127,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 113.03) (xy 215.9 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6531c3f-2f71-43d8-8b20-fee6eaa67c75")
+	)
+	(wire
+		(pts
 			(xy 116.84 163.83) (xy 116.84 166.37)
 		)
 		(stroke
@@ -9418,6 +9444,16 @@
 			(type default)
 		)
 		(uuid "d818ae04-ee37-42bd-901b-a4f70bab1f83")
+	)
+	(wire
+		(pts
+			(xy 215.9 120.65) (xy 217.17 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8971ecc-cccc-4618-a3eb-d4a65b007c36")
 	)
 	(wire
 		(pts
@@ -10963,7 +10999,7 @@
 	)
 	(hierarchical_label "ALU_Cin"
 		(shape output)
-		(at 215.9 113.03 0)
+		(at 217.17 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13393,6 +13429,83 @@
 			(project "HC4_KiCad_tb"
 				(path "/ac701ae9-c0d5-4247-9a0e-c458418535da/6e4dc021-c918-40cb-ba03-77c6a38cd702"
 					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 120.65 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e6eaa01-b200-4d14-b4e6-eaf2b2eec329")
+		(property "Reference" "TP15"
+			(at 220.472 115.57 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 220.472 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 217.17 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc950d36-d9a0-47e5-b36b-ac7fc179e6db")
+		)
+		(instances
+			(project "HC4_KiCad"
+				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8/164b1f41-83dc-48ee-8dfe-457b556a7022"
+					(reference "TP15")
 					(unit 1)
 				)
 			)
