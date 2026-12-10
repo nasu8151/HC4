@@ -11447,7 +11447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1012638f-93d3-4791-9d4e-6101b097551c")
-		(property "Reference" "TP14"
+		(property "Reference" "TP15"
 			(at 250.952 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11506,7 +11506,7 @@
 		(instances
 			(project "HC4_KiCad"
 				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8/164b1f41-83dc-48ee-8dfe-457b556a7022"
-					(reference "TP14")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -13446,7 +13446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e6eaa01-b200-4d14-b4e6-eaf2b2eec329")
-		(property "Reference" "TP15"
+		(property "Reference" "TP14"
 			(at 220.472 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13505,7 +13505,7 @@
 		(instances
 			(project "HC4_KiCad"
 				(path "/33731ded-38c0-4297-bdd8-92b082f46ff8/164b1f41-83dc-48ee-8dfe-457b556a7022"
-					(reference "TP15")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
